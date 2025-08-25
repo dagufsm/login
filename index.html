@@ -8,7 +8,7 @@
     /* Reset básico */
     * {
       margin: 0;
-      padding:15;
+      padding: 0;
       box-sizing: border-box;
     }
 
@@ -19,12 +19,23 @@
       justify-content: center;
       align-items: center;
       font-family: Arial, sans-serif;
+      position: relative;
+      overflow: hidden;
+    }
 
-      /* Fundo com overlay para simular transparência */
-      background: 
-        linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
-        url("https://www.ufsm.br/app/uploads/sites/961/2025/08/Reitoria-Carolina-Lemos.jpg") no-repeat center center;
+    /* Fundo com imagem e opacidade */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url("https://www.ufsm.br/app/uploads/sites/961/2025/08/Reitoria-Carolina-Lemos.jpg");
       background-size: cover;
+      background-position: center;
+      opacity: 0.75;
+      z-index: -1;
     }
 
     .logo {
@@ -32,7 +43,7 @@
     }
 
     .login-box {
-      background-color: rgba(69, 69, 69, 0.75); /* cor com transparência 75% */
+      background-color: rgba(69, 69, 69, 0.85); /* cor com transparência */
       padding: 30px;
       border-radius: 12px;
       width: 300px;
