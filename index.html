@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal - Login</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding:15;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+
+      /* Fundo com overlay para simular transparência */
+      background: 
+        linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
+        url("https://www.ufsm.br/app/uploads/sites/961/2025/08/Reitoria-Carolina-Lemos.jpg") no-repeat center center;
+      background-size: cover;
+    }
+
+    .logo {
+      margin-bottom: 20px;
+    }
+
+    .login-box {
+      background-color: rgba(69, 69, 69, 0.75); /* cor com transparência 75% */
+      padding: 30px;
+      border-radius: 12px;
+      width: 300px;
+      text-align: center;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.5);
+    }
+
+    .login-box h2 {
+      color: white;
+      margin-bottom: 20px;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .login-box button {
+      width: 100%;
+      padding: 12px;
+      background-color: #4CAF50;
+      border: none;
+      border-radius: 6px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .login-box button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <!-- Logo acima da caixa -->
+  <div class="logo">
+    <img src="https://www.ufsm.br/app/uploads/sites/961/2025/08/HubDoc_Logo.png" 
+         alt="Logo HubDoc" 
+         width="200" 
+         height="auto">
+  </div>
+
+  <div class="login-box">
+    <h2>Login</h2>
+    <input type="text" placeholder="Nome do usuário" required>
+    <input type="password" placeholder="Senha" required>
+    <button>Acessar</button>
+  </div>
+</body>
+</html>
